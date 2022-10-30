@@ -1,0 +1,1 @@
+Welcome to the 2143-BreckinH-OOP wiki! This wiki will contain the basic core concepts of OOP and will have concepts along with matching definitions.
