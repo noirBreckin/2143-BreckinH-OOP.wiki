@@ -1,0 +1,1 @@
+The process of hiding most code and data aside from the relevant data.
