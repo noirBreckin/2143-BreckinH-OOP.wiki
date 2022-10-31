@@ -3,9 +3,9 @@ In object-oriented programming, abstraction is one of three central principles (
 *EXAMPLE*
 
 Class Ayo{
-==Private:==
- ==int cool;==
- ==int nice;==
+**Private:**
+ **int cool;**
+ **int nice;**
 Public:
    Ayo();
    Ayo(int);
