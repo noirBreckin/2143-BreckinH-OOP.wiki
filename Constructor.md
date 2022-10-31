@@ -3,3 +3,16 @@
 
 *EXAMPLE*
 
+Class Words{
+Private:
+   int cool;
+   int nice;
+Public:
+   **Ayo();**
+   **Ayo(int);**
+friend Ayo;
+};
+
+Class Ayo::Words{
+
+};
