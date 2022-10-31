@@ -1,1 +1,1 @@
-f
+Multiple Inheritance is a feature of an object-oriented concept, where a class can inherit properties of more than one parent class. 
