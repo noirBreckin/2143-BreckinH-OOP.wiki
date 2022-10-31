@@ -6,7 +6,7 @@ Attributes in object-oriented programming are defined for classes and objects su
 Class Ayo{
 Private:
    **int cool;**
-  ** int nice;**
+   **int nice;**
 Public:
    Ayo();
    Ayo(int);
