@@ -2,12 +2,13 @@ Attributes in object-oriented programming are defined for classes and objects su
 
 
 *EXAMPLE*
-
+'''cpp
 Class Ayo{
 Private:
-   **int cool;**
-   **int nice;**
+   int cool;
+   int nice;
 Public:
    Ayo();
    Ayo(int);
 };
+'''
