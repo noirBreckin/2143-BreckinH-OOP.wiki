@@ -3,6 +3,7 @@ When we declare a member of a class as static it means no matter how many object
 
 *EXAMPLE*
 
+'''cpp
 Class Words{
 **Private:**
    int cool;
@@ -18,3 +19,4 @@ friend Ayo;
 Class Ayo::Words{
 
 };
+'''
