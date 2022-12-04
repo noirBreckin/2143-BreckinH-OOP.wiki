@@ -3,7 +3,7 @@ In object-oriented programming, a member variable (sometimes called a member fie
 
 **EXAMPLE**
 
-
+'''cpp
 Class Words{
 Private:
    int cool;
@@ -17,3 +17,4 @@ friend Ayo;
 Class Ayo::Words{
 
 };
+'''
