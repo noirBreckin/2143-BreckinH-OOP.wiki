@@ -3,6 +3,7 @@ Broadly speaking, public means everyone is allowed to access, private means that
 
 *EXAMPLE*
 
+'''cpp
 Class Words{
 **Private:**
    int cool;
@@ -18,3 +19,4 @@ friend Ayo;
 Class Ayo::Words{
 
 };
+'''
