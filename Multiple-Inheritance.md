@@ -2,6 +2,8 @@ Multiple Inheritance is a feature of an object-oriented concept, where a class c
 
 
 *EXAMPLE*
+
+'''cpp
 Class Words;
 Class Letters;
 Class Words{
@@ -24,3 +26,4 @@ friend Letters;
 
 Class Letters::Ayo::Words{
 }
+'''
