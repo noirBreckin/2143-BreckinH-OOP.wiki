@@ -3,6 +3,7 @@ Polymorphism is a feature of object-oriented programming languages that allows a
 
 *EXAMPLE*
 
+'''cpp
 Class Words{
 Private:
    int cool;
@@ -16,3 +17,4 @@ friend Ayo;
 Class Ayo::Words{
 
 };
+'''
