@@ -3,6 +3,7 @@ A virtual function or virtual method in an OOP language is a function or method 
 
 *EXAMPLE*
 
+'''cpp
 Class Words{
 **Private:**
    int cool;
@@ -18,3 +19,4 @@ friend Ayo;
 Class Ayo::Words{
 
 };
+'''
